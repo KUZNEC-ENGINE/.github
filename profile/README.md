@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  A general-purpose engine written in <a href="https://github.com/kovalang-org/kova">Kova</a>.
+  A general-pürpose engine written in <a href="https://github.com/kovalang-org/kova">Kova</a>
 </p>
 
 <p align="center">
